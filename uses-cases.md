@@ -85,3 +85,51 @@ Le système (l'extension) effectue une vérification de mise à jour et trouve u
 ## Cas d'utilisation alternatif
 
 Si l'utilisateur préfère, il peut désactiver les mises à jour automatiques et choisir de les installer manuellement après avoir reçu une notification de disponibilité d'une mise à jour.
+
+# Use case 3 : Blocage des sites Web dangereux
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur navigue sur un site Web potentiellement dangereux.
+2. L'extension vérifie si ce site Web répond aux critères de sécurité.
+3. L'extension bloque l'accès à ce site s'il est dangereux.
+
+## Extensions
+
+* L'extension doit utiliser une variété de méthodes pour vérifier la sécurité des sites Web, telles que l'analyse des listes noires et des listes blanches, l'analyse des certificats SSL et l'analyse du code HTML.
+* L'extension doit fournir une réponse claire et concise aux utilisateurs si un site Web est dangereux.
+* L'extension doit fournir une option aux utilisateurs pour continuer à visiter un site Web dangereux.
+
+## Détails supplémentaires
+
+* L'extension doit utiliser une variété de méthodes pour identifier les sites Web dangereux. Ces méthodes peuvent inclure :
+    * L'analyse des listes noires de sites Web connus pour être dangereux.
+    * L'analyse des certificats SSL pour détecter les certificats invalides ou expirés.
+    * L'analyse du code HTML des sites Web pour détecter les signes de logiciels malveillants ou de phishing.
+* L'extension doit fournir une réponse claire et concise aux utilisateurs si un site Web est dangereux. La réponse doit indiquer clairement à l'utilisateur si le site Web est sûr ou non. Par exemple, l'extension peut afficher un message indiquant "Ce site Web est dangereux. Voulez-vous continuer ?"
+* L'extension doit fournir une option aux utilisateurs pour continuer à visiter un site Web dangereux. Les utilisateurs doivent avoir la possibilité de prendre leur propre décision quant à la visite d'un site Web dangereux.
+
+## Exemple
+
+L'utilisateur navigue sur un site Web qui prétend être la page de connexion d'une banque. L'extension analyse le site Web et détecte des signes de phishing. L'extension affiche un message indiquant "Ce site Web est dangereux. Voulez-vous continuer ?" L'utilisateur clique sur "Non" et le site Web est bloqué.
+
+## Critères de réussite
+
+* L'extension identifie et bloque les sites Web dangereux avec précision.
+* L'extension fournit une réponse claire et concise aux utilisateurs si un site Web est dangereux.
+* L'extension fournit une option aux utilisateurs pour continuer à visiter un site Web dangereux.
+
+## Critères d'échec
+
+* L'extension ne parvient pas à identifier les sites Web dangereux.
+* L'extension ne fournit pas une réponse claire et concise aux utilisateurs si un site Web est dangereux.
+* L'extension ne fournit pas une option aux utilisateurs pour continuer à visiter un site Web dangereux.
+
+## Cas d'utilisation alternatif
+
+* L'utilisateur peut également configurer l'extension pour qu'elle bloque automatiquement les sites Web dangereux. Dans ce cas, l'utilisateur n'aura pas besoin de prendre une décision quant à la visite d'un site Web dangereux.
+
