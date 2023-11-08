@@ -239,7 +239,7 @@ Les attaques de phishing sont une forme de cybercriminalité qui consiste à env
 Le blocage des liens malveillants est une mesure importante pour protéger les utilisateurs contre ces attaques.
 
 
-# Use case 1 : Création d'un compte
+# Use case 6 : Création d'un compte
 
 ## Acteur
 
@@ -277,7 +277,7 @@ L'utilisateur ouvre l'extension du gestionnaire de mots de passe. L'utilisateur 
 * L'utilisateur ne saisit pas les informations personnelles correctes.
 * L'extension ne peut pas créer un compte pour l'utilisateur.
 
-# Use case 6 : Stockage des mots de passe
+# Use case 7 : Stockage des mots de passe
 
 ## Acteur
 
@@ -314,7 +314,7 @@ L'utilisateur ouvre l'extension du gestionnaire de mots de passe. L'utilisateur 
 * L'utilisateur ne saisit pas les informations de connexion correctes.
 * L'extension ne peut pas crypter les informations de connexion.
 
-# Use case 3 : Génération de mots de passe forts et uniques
+# Use case 8 : Génération de mots de passe forts et uniques
 
 ## Acteur
 
