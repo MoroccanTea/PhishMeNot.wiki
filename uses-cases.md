@@ -238,3 +238,98 @@ Les attaques de phishing sont une forme de cybercriminalité qui consiste à env
 
 Le blocage des liens malveillants est une mesure importante pour protéger les utilisateurs contre ces attaques.
 
+
+# Use case 1 : Création d'un compte
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur ouvre l'extension du gestionnaire de mots de passe.
+2. L'utilisateur clique sur le bouton "Créer un compte".
+3. L'utilisateur saisit ses informations personnelles, telles que son nom, son adresse e-mail et un mot de passe.
+4. L'utilisateur clique sur le bouton "Créer un compte".
+
+## Extensions
+
+* L'extension doit fournir un formulaire pour que les utilisateurs saisissent leurs informations personnelles.
+* L'extension doit vérifier que les informations personnelles saisies sont correctes.
+* L'extension doit créer un compte pour l'utilisateur.
+
+## Détails supplémentaires
+
+* L'extension doit fournir un formulaire pour que les utilisateurs saisissent leurs informations personnelles, telles que leur nom, leur adresse e-mail et un mot de passe. Les informations personnelles doivent être cryptées pour les protéger.
+* L'extension doit vérifier que les informations personnelles saisies sont correctes. Si les informations sont incorrectes, l'extension doit afficher un message d'erreur.
+* L'extension doit créer un compte pour l'utilisateur. Le compte doit inclure les informations personnelles saisies par l'utilisateur, ainsi qu'un mot de passe principal.
+
+## Exemple
+
+L'utilisateur ouvre l'extension du gestionnaire de mots de passe. L'utilisateur clique sur le bouton "Créer un compte". L'utilisateur saisit son nom, son adresse e-mail et un mot de passe. L'utilisateur clique sur le bouton "Créer un compte". L'extension vérifie que les informations saisies sont correctes. L'extension crée un compte pour l'utilisateur.
+
+## Critères de réussite
+
+* L'utilisateur crée un compte avec succès.
+
+## Critères d'échec
+
+* L'utilisateur ne saisit pas les informations personnelles correctes.
+* L'extension ne peut pas créer un compte pour l'utilisateur.
+
+# Use case 6 : Stockage des mots de passe
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur ouvre l'extension du gestionnaire de mots de passe.
+2. L'utilisateur saisit son nom d'utilisateur et son mot de passe principal.
+3. L'utilisateur clique sur le bouton "Se connecter".
+4. L'utilisateur saisit le nom du site Web, le nom d'utilisateur et le mot de passe.
+5. L'utilisateur clique sur le bouton "Enregistrer".
+
+## Extensions
+
+* L'extension doit fournir un formulaire pour que les utilisateurs saisissent les informations de connexion.
+* L'extension doit crypter les informations de connexion avant de les stocker.
+
+## Détails supplémentaires
+
+* L'extension doit fournir un formulaire pour que les utilisateurs saisissent les informations de connexion. Les informations de connexion doivent inclure le nom du site Web, le nom d'utilisateur et le mot de passe.
+* L'extension doit crypter les informations de connexion avant de les stocker. Cela permet de protéger les informations de connexion des personnes non autorisées.
+
+## Exemple
+
+L'utilisateur ouvre l'extension du gestionnaire de mots de passe. L'utilisateur saisit son nom d'utilisateur et son mot de passe principal. L'utilisateur clique sur le bouton "Se connecter". L'utilisateur saisit le nom du site Web "Facebook", le nom d'utilisateur "johndoe" et le mot de passe "password123". L'utilisateur clique sur le bouton "Enregistrer". L'extension crypte les informations de connexion et les stocke dans le compte de l'utilisateur.
+
+## Critères de réussite
+
+* Les informations de connexion sont stockées avec succès.
+
+## Critères d'échec
+
+* L'utilisateur ne saisit pas les informations de connexion correctes.
+* L'extension ne peut pas crypter les informations de connexion.
+
+# Use case 3 : Génération de mots de passe forts et uniques
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur ouvre l'extension du gestionnaire de mots de passe.
+2. L'utilisateur saisit le nom du site Web.
+3. L'utilisateur clique sur le bouton "Générer un mot de passe".
+4. L'extension affiche un mot de passe fort et unique.
+
+## Extensions
+
+* L'extension doit générer des mots de passe qui répondent aux critères de sécurité suivants :
+    * Au moins 12 caractères de long
+    * Incluent
+
