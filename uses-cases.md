@@ -184,3 +184,57 @@ L'utilisateur peut également configurer l'extension pour qu'elle bloque automat
 
 Ce use case est important car il permet aux utilisateurs de prendre conscience des risques associés à la visite de sites Web dangereux. Il permet également aux utilisateurs de prendre leur propre décision quant à la visite de ces sites Web.
 
+# Use case 5 : Blocage des attaques de phishing
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur reçoit un lien malveillant par e-mail.
+2. L'extension bloque l'ouverture du lien.
+3. L'utilisateur est averti que le lien est dangereux.
+
+## Extensions
+
+* L'extension doit utiliser une variété de méthodes pour identifier les liens malveillants.
+* L'extension doit bloquer l'ouverture des liens malveillants.
+* L'extension doit avertir l'utilisateur que le lien est dangereux.
+
+## Détails supplémentaires
+
+* L'extension doit utiliser une variété de méthodes pour identifier les liens malveillants, telles que :
+    * L'analyse des listes noires de liens connus pour être malveillants.
+    * L'analyse des certificats SSL pour détecter les certificats invalides ou expirés.
+    * L'analyse du code HTML des liens pour détecter les signes de phishing.
+* L'extension doit bloquer l'ouverture des liens malveillants en empêchant le navigateur Web de charger la page Web associée au lien.
+* L'extension doit avertir l'utilisateur que le lien est dangereux en affichant une fenêtre contextuelle ou un message d'erreur.
+
+## Exemple
+
+L'utilisateur reçoit un e-mail d'une banque qui lui demande de cliquer sur un lien pour réinitialiser son mot de passe. L'extension analyse le lien et détecte des signes de phishing. L'extension bloque l'ouverture du lien et affiche un message d'avertissement indiquant "Ce lien est dangereux. Ne cliquez pas dessus."
+
+## Critères de réussite
+
+* L'extension identifie et bloque les liens malveillants avec précision.
+* L'extension avertit les utilisateurs des liens malveillants.
+
+## Critères d'échec
+
+* L'extension ne parvient pas à identifier les liens malveillants.
+* L'extension ne bloque pas les liens malveillants.
+* L'extension n'avertit pas les utilisateurs des liens malveillants.
+
+## Cas d'utilisation alternatif
+
+L'utilisateur peut également configurer l'extension pour qu'elle bloque automatiquement les liens malveillants. Dans ce cas, l'utilisateur n'aura pas besoin de prendre une décision quant à l'ouverture d'un lien malveillant.
+
+**Commentaires**
+
+Ce use case est important car il permet de protéger les utilisateurs contre les attaques de phishing.
+
+Les attaques de phishing sont une forme de cybercriminalité qui consiste à envoyer des e-mails ou des messages texte frauduleux qui semblent provenir d'une source fiable, telle qu'une banque ou une entreprise. Ces e-mails ou messages texte contiennent souvent un lien qui, lorsqu'il est cliqué, dirige l'utilisateur vers un site Web malveillant qui peut lui voler des informations personnelles.
+
+Le blocage des liens malveillants est une mesure importante pour protéger les utilisateurs contre ces attaques.
+
