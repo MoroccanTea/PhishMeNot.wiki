@@ -43,7 +43,7 @@ L'utilisateur ouvre le site Web de l'extension et clique sur le bouton "Installe
 
 L'utilisateur peut également installer l'extension à partir du magasin d'applications du navigateur Web. Dans ce cas, le processus d'installation est similaire.
 
-# Cas d'utilisation 2 : Mise à jour automatique de l'extension
+# Use case 2 : Mise à jour automatique de l'extension
 
 ## Acteur
 
