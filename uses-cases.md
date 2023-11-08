@@ -333,3 +333,110 @@ L'utilisateur ouvre l'extension du gestionnaire de mots de passe. L'utilisateur 
     * Au moins 12 caractères de long
     * Incluent
 
+# Use case 9 : Activation des fonctionnalités de protection de la vie privée
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur ouvre l'extension du gestionnaire de mots de passe.
+2. L'utilisateur clique sur le bouton "Paramètres".
+3. L'utilisateur active les fonctionnalités de protection de la vie privée.
+
+## Extensions
+
+* L'extension doit fournir un menu de paramètres qui permet aux utilisateurs d'activer ou de désactiver les fonctionnalités de protection de la vie privée.
+
+## Détails supplémentaires
+
+* L'extension doit fournir un menu de paramètres qui permet aux utilisateurs d'activer ou de désactiver les fonctionnalités de protection de la vie privée suivantes :
+    * Masquage de l'adresse IP
+    * Blocage des trackers
+
+## Exemple
+
+L'utilisateur ouvre l'extension du gestionnaire de mots de passe. L'utilisateur clique sur le bouton "Paramètres". L'utilisateur active les fonctionnalités de protection de la vie privée. L'extension masque l'adresse IP de l'utilisateur et bloque les trackers.
+
+## Critères de réussite
+
+* Les fonctionnalités de protection de la vie privée sont activées avec succès.
+
+## Critères d'échec
+
+* L'utilisateur ne parvient pas à trouver les paramètres de protection de la vie privée.
+* L'utilisateur ne parvient pas à activer les fonctionnalités de protection de la vie privée.
+
+# Use case 10 : Masquage de l'adresse IP
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur active la fonctionnalité de masquage de l'adresse IP.
+2. L'extension utilise un service VPN pour masquer l'adresse IP de l'utilisateur.
+3. L'utilisateur peut naviguer sur le Web de manière anonyme.
+
+## Extensions
+
+* L'extension doit utiliser un service VPN pour masquer l'adresse IP de l'utilisateur.
+
+## Détails supplémentaires
+
+* L'extension doit utiliser un service VPN fiable qui offre une bonne protection de la vie privée.
+
+## Exemple
+
+L'utilisateur active la fonctionnalité de masquage de l'adresse IP. L'extension utilise un service VPN pour masquer l'adresse IP de l'utilisateur. L'utilisateur peut naviguer sur le Web de manière anonyme.
+
+## Critères de réussite
+
+* L'adresse IP de l'utilisateur est masquée avec succès.
+
+## Critères d'échec
+
+* L'extension ne parvient pas à utiliser le service VPN.
+* L'extension ne parvient pas à masquer l'adresse IP de l'utilisateur.
+
+# Use case 11 : Blocage des trackers
+
+## Acteur
+
+* Utilisateur
+
+## Scénario principal
+
+1. L'utilisateur active la fonctionnalité de blocage des trackers.
+2. L'extension utilise une liste de filtres pour bloquer les trackers.
+3. L'utilisateur peut naviguer sur le Web sans être suivi.
+
+## Extensions
+
+* L'extension doit utiliser une liste de filtres pour bloquer les trackers.
+
+## Détails supplémentaires
+
+* L'extension doit utiliser une liste de filtres à jour qui inclut les derniers trackers connus.
+
+## Exemple
+
+L'utilisateur active la fonctionnalité de blocage des trackers. L'extension utilise une liste de filtres pour bloquer les trackers. L'utilisateur peut naviguer sur le Web sans être suivi.
+
+## Critères de réussite
+
+* Les trackers sont bloqués avec succès.
+
+## Critères d'échec
+
+* L'extension ne parvient pas à utiliser la liste de filtres.
+* L'extension ne parvient pas à bloquer les trackers.
+
+**Commentaires**
+
+Ces use cases couvrent les principales fonctionnalités de protection de la vie privée offertes par l'extension. En activant ces fonctionnalités, les utilisateurs peuvent naviguer sur le Web de manière anonyme et sans être suivis.
+
+Il est important de noter que ces fonctionnalités ne sont pas infaillibles. Les trackers sont constamment mis à jour et peuvent parfois contourner les protections de l'extension. Cependant, ces fonctionnalités offrent une bonne protection de la vie privée et peuvent aider les utilisateurs à réduire le risque d'être suivis en ligne.
+
