@@ -15,12 +15,12 @@
 
 ![Extension PhisMeNot](https://github.com/MoroccanTea/PhishMeNot/assets/61408921/9169e569-3fa0-4831-9c77-91c531bb9f5f)
 
-## En tant q'utilisateur je veux voir mes historique de scan
+## User storie 2: En tant q'utilisateur je veux voir mes historique de scan
 * L'utilisateur accede a son dashboard
 * L'utilisateur a la liste d'historique de scan(scan + résultat)
 * L'utilisateur a accès a un bouton dropdown pour filtrer ses historiques
 
-## En tant qu'utilisateur je veux voir mes statistiques en fonction de différentes période
+## User storie 3: En tant qu'utilisateur je veux voir mes statistiques en fonction de différentes période
 * L'utilisateur accede a son dashboard
 * 
 
