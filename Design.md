@@ -19,3 +19,13 @@
 # Settings
 
 ![Extension PhisMeNot Settings](https://github.com/MoroccanTea/PhishMeNot/assets/61408921/1972bd79-7a0e-412f-9ec1-c439b5bcbf0b)
+
+# Access password manager
+
+
+![Extension Access password manager](https://github.com/MoroccanTea/PhishMeNot/assets/61408921/e058a5f7-c7e1-42be-86ce-d0aca49ea2b9)
+
+
+# Password manager
+
+![Extension PhisMeNot password manager](https://github.com/MoroccanTea/PhishMeNot/assets/61408921/b5acc638-276a-42c5-8855-c149916474c9)
