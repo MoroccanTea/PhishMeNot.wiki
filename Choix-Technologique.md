@@ -76,3 +76,5 @@ Procédures pour la mise à jour de l'extension et sa compatibilité avec les na
 ## FAQ
 
 Réponses aux questions fréquemment posées sur l'utilisation et le dépannage de l'extension.
+
+- Haidar Abdelaziz
