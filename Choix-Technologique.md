@@ -25,6 +25,9 @@ Des explications détaillées sur la structure de la page d'options et des compo
 #### Scripting JavaScript
 Les détails des scripts pour la logique de l'extension, la communication avec l'API Flask et les écouteurs d'événements sont expliqués.
 
+#### ORM Database
+La Base De Données est crée avec SQLAlchemy pour le mapping relationel des objets.
+
 ## Développement
 ### Backend Flask
 #### Configuration
