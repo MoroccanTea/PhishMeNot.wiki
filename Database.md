@@ -39,10 +39,4 @@
 - **IsBlacklisted (BOOLEAN):** Indicates whether the website is blacklisted.
 - **IsWhitelisted (BOOLEAN):** Indicates whether the website is whitelisted.
 
-
-![image](https://github.com/MoroccanTea/PhishMeNot/assets/100418211/c96eac07-ac73-4394-a1a9-6db6f5430fd0)
-
-
-## Link To Database
-
-(https://we.tl/t-NBrI0Y2A2Z)
+![Capture d'écran 2023-12-01 164702](https://github.com/MoroccanTea/PhishMeNot/assets/100418211/c36d8dac-0035-4c06-afa7-fa053f2fa3b8)
