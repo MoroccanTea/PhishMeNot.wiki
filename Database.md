@@ -4,6 +4,10 @@
 - **UserID (INT, PRIMARY KEY):** Unique identifier for each user.
 - **Username (VARCHAR(255)):** User's username.
 - **Password (VARCHAR(255)):** User's password.
+- **IsGoogleAccount (BOOLEAN)** User connected with google account or not
+- **GoogleToken (VARCHAR(255))** If "IsGoogleAccount" is False, then GoogleToken Is Automatically set to null
+- **VirusTotalAPIKey (VARCHAR(255))** User's unique API for Virus Total
+- **Email (VARCHAR(255))** User's Email Account
 
 ## Table: Websites
 - **WebsiteID (INT, PRIMARY KEY):** Unique identifier for each website.
@@ -22,6 +26,9 @@
 - **UserID (INT, FOREIGN KEY):** References the `Users` table, linking the email scan to a specific user.
 - **LastScanDate (DATE):** Date of the last email scan.
 - **IsSecure (BOOLEAN):** Indicates whether the email account is secure.
+- **IsSuspicious(BOOLEAN)** If user's account is under investiogation for suspicious activity.
+- **SenderAddress(VARCHAR(255))** Sender's Email address
+- **IsSenderBlacklisted(BOOLEAN)** If sender sent a phishing Email
 
 ## Table: WebsiteStatistics
 - **StatisticID (INT, PRIMARY KEY):** Unique identifier for each website statistic.
